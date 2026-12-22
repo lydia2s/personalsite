@@ -1,0 +1,194 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+% Tailored for: Amazon -- UX Designer Intern, Summer 2027 (Job ID 10592766)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Lydia He} \\ \vspace{1pt}
+    \small 408-614-9443 $|$ \href{mailto:lhe309@gatech.edu}{\underline{lhe309@gatech.edu}} $|$
+    \href{https://www.linkedin.com/in/lydiahhe}{\underline{linkedin.com/in/lydiahhe}} $|$
+    \href{https://lydiahe.com}{\underline{Portfolio: lydiahe.com}} $|$
+    \href{https://github.com/lydia2s}{\underline{github.com/lydia2s}} \\ \vspace{2pt}
+    \small U.S. Citizen
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Georgia Institute of Technology}{Atlanta, GA}
+      {B.S. in Computational Media, Minor in Industrial Design $|$ GPA: 3.62/4.00}{Expected May 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Coursework:} Industrial Design Studio, Objects \& Design, Artificial Intelligence, Data Structures \& Algorithms}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{UX Design}{: User Research, Surveys, Usability Testing, User Flows, Wireframes, Mockups, Click-Through Prototypes} \\
+     \textbf{Systems \& Standards}{: Style Guides, UI Specs, Mobile \& Web Patterns, Accessibility (ARIA, Keyboard Nav)} \\
+     \textbf{Tools}{: Figma, FigJam, Adobe Photoshop, Illustrator, Procreate, Blender; Claude, Cursor, ChatGPT} \\
+     \textbf{Building with Developers}{: HTML/CSS/JavaScript, Java, Python, Unity, Git/GitHub}
+    }}
+ \end{itemize}
+
+
+%-----------PROJECTS-----------
+\section{Design Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{iTravl} -- Travel Companion App (Rice Designathon 2025, team of 4) $|$ \emph{Figma}}{2025}
+          \resumeItemListStart
+            \resumeItem{Validated the problem with a survey of 20 travelers (14 said translation apps miss context, tone, or culture) and benchmarked 4 competitors to find the unmet need}
+            \resumeItem{Turned findings into scenarios (ordering food with dietary restrictions, asking directions), sketched flows on paper, built lo-fi wireframes, and co-designed the hi-fi click-through prototype}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{CareBear} -- Caregiver Handoff App (Hack Like W@CC 2026, team of 4) $|$ \emph{Figma, Motion}}{2026}
+          \resumeItemListStart
+            \resumeItem{Mapped setup, onboarding, tap-to-log, and handoff flows and annotated lo-fi wireframes for exhausted, often one-handed caregivers before any code was written; two engineers built them in React}
+            \resumeItem{Created the brand system: palette and type, a mascot with 8 mood poses, printed NFC sticker labels, and the demo-day motion showreel}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{SpeechWrite} -- Speech-Recognition Bias Tool (Hacklytics 2026, team of 2) $|$ \emph{Figma, HTML/CSS/JS}}{2026}
+          \resumeItemListStart
+            \resumeItem{A table of per-sound error rates was unreadable for non-experts, so I designed two views (a globe heatmap for at-a-glance comparison and per-accent drill-down charts), then built them myself}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Data Dump} -- Game UI (GMTK Game Jam 2026, team of 5) $|$ \emph{Figma, FigJam, Unity}}{2026}
+          \resumeItemListStart
+            \resumeItem{Defined the UI style, screen list, and HUD layout, mocked up every screen in Figma, and built the UI in Unity; reworked a menu-based shop into drag-to-equip with a live stats panel so players saw changes instantly}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Portfolio Website} (lydiahe.com) $|$ \emph{HTML/CSS/JavaScript}}{2026}
+          \resumeItemListStart
+            \resumeItem{Designed and built a case-study template for visual storytelling, with an accessible modal viewer (ARIA, keyboard)}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Product and Design Senior Ambassador}{July 2026 -- Present}
+      {Meitu Inc.}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Analyzing consumer photo and video apps (10M+ users) for unmet user needs and presenting proposals with Figma prototypes; averaging a 1.3x bonus multiplier per report, one adopted into production}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Project Co-Lead -- 3D, Animation, VFX \& UI}{Summer 2026 -- Present}
+      {Unraveling -- Georgia Tech Video Game Development Club}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Co-leading a 40+ person multidisciplinary team (art, programming, audio); lead 10+ artists and wrote the style guide and design patterns every artist follows}
+        \resumeItem{Ran usability playtests with 12 players: 10 of 12 found the UI clear, but 5 of 12 couldn't read attack direction, showing polish isn't clarity; now redesigning the cues}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Design Board}{Aug. 2025 -- Present}
+      {Chinese Student Association -- Georgia Tech}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Designing flyers, social graphics, and merch for 1,000+ attendee events; my merch designs earn 1k+ USD a year}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+\end{document}

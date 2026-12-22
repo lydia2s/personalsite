@@ -1,0 +1,188 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+% Tailored for: DoorDash -- Product Design, Intern (Summer 2027), San Francisco / New York
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Lydia He} \\ \vspace{1pt}
+    \small 408-614-9443 $|$ \href{mailto:lhe309@gatech.edu}{\underline{lhe309@gatech.edu}} $|$
+    \href{https://www.linkedin.com/in/lydiahhe}{\underline{linkedin.com/in/lydiahhe}} $|$
+    \href{https://lydiahe.com}{\underline{Portfolio: lydiahe.com}} $|$
+    \href{https://github.com/lydia2s}{\underline{github.com/lydia2s}} \\ \vspace{2pt}
+    \small U.S. Citizen
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Georgia Institute of Technology}{Atlanta, GA}
+      {B.S. in Computational Media, Minor in Industrial Design $|$ GPA: 3.62/4.00}{Expected May 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Coursework:} Artificial Intelligence, Industrial Design Studio, Objects \& Design, Data Structures \& Algorithms}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Product Design}{: User Research \& Testing, User Flows, Wireframes, Hi-Fi Prototypes, Visual Design, Style Guides} \\
+     \textbf{AI in My Process}{: Claude, Cursor, ChatGPT, Figma AI; designing AI chat, summaries, and suggestions} \\
+     \textbf{Tools \& Code}{: Figma, FigJam, Photoshop, Illustrator, Procreate, Blender; HTML/CSS/JavaScript, Python, Java, Git} \\
+     \textbf{Interests}{: Content creation, photography, video editing, drawing, 3D modeling, gaming}
+    }}
+ \end{itemize}
+
+
+\section{AI \& Product Design Case Studies}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{CareBear} -- AI Care Handoff (Hack Like W@CC 2026, team of 4) $|$ \emph{Figma, Motion; team: React, Gemini API}}{2026}
+          \resumeItemListStart
+            \resumeItem{Designed for a handoff between two user groups, private-duty nurses and exhausted parents of medically complex kids: mapped setup, onboarding, tap-to-log, and shift-handoff flows for often one-handed users}
+            \resumeItem{Designed the AI touchpoints: a shift summary on the home screen, 2--3 suggested notes on each NFC tap so logging takes one tap, and a handoff summary built from what was already logged; shipped as a live web app}
+            \resumeItem{Created the brand (palette, type, mascot with 8 mood states, printed NFC labels) and the demo-day showreel}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{iTravl} -- AI Travel Companion (Rice Designathon 2025, 48 hrs, team of 4) $|$ \emph{Figma}}{2025}
+          \resumeItemListStart
+            \resumeItem{Surveyed 20 travelers (14 named something translation apps get wrong) and benchmarked 4 competitors to find the gap: no tool pairs context-aware translation with cultural guidance on the go}
+            \resumeItem{Designed lo-fi flows and co-designed the hi-fi prototype: Translation and Learning modes and Travl Buddy, an AI chatbot that explains translations in context}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{SpeechWrite} -- AI Bias Visualizer (Hacklytics 2026, team of 2) $|$ \emph{Figma, HTML/CSS/JS, OpenAI Whisper}}{2026}
+          \resumeItemListStart
+            \resumeItem{Designed and built the UI that makes speech-recognition bias readable: a globe heatmap for at-a-glance comparison and per-accent drill-downs; analysis found 2--5x higher error rates for non-Western accents}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Data Dump} (GMTK Game Jam 2026, 48 hrs, shipped on itch.io) $|$ \emph{Figma, Unity}}{2026}
+          \resumeItemListStart
+            \resumeItem{Set the UI direction, designed every screen in Figma, and built them in Unity; the shop became drag-to-equip with a live stats panel so the loop taught itself with zero onboarding}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Product and Design Senior Ambassador}{July 2026 -- Present}
+      {Meitu Inc.}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Analyzing consumer photo and video apps (10M+ users) for unmet user needs and pitching proposals as Figma prototypes; averaging a 1.3x bonus multiplier per report, with one adopted into production}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Project Co-Lead -- 3D, Animation, VFX \& UI}{Summer 2026 -- Present}
+      {Unraveling -- Georgia Tech Video Game Development Club}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Co-leading a 40+ person team across art, programming, and audio; lead 10+ artists and wrote their style guide}
+        \resumeItem{Test with players every milestone: 10 of 12 found the UI clear, but 5 of 12 couldn't read attack direction; now redesigning the cues to retest}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Design Board}{Aug. 2025 -- Present}
+      {Chinese Student Association -- Georgia Tech}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Designing flyers, social graphics, and merch for 1,000+ attendee events; my merch designs earn 1k+ USD a year}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+\end{document}

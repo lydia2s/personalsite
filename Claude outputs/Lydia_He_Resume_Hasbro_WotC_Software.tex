@@ -1,0 +1,196 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+% Tailored for: Hasbro / Wizards of the Coast -- 2027 Summer IT & Software Internships (Renton, WA)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Lydia He} \\ \vspace{1pt}
+    \small 408-614-9443 $|$ \href{mailto:lhe309@gatech.edu}{\underline{lhe309@gatech.edu}} $|$
+    \href{https://www.linkedin.com/in/lydiahhe}{\underline{linkedin.com/in/lydiahhe}} $|$
+    \href{https://lydiahe.com}{\underline{Portfolio: lydiahe.com}} $|$
+    \href{https://github.com/lydia2s}{\underline{github.com/lydia2s}} \\ \vspace{2pt}
+    \small U.S. Citizen
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Georgia Institute of Technology}{Atlanta, GA}
+      {Bachelor of Science in Computational Media, Minor in Industrial Design $|$ GPA: 3.62/4.00}{Expected May 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Coursework:} Objects \& Design, Data Structures \& Algorithms, Systems Programming in C, Artificial Intelligence}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, JavaScript, HTML/CSS, C, C\#} \\
+     \textbf{Apps, Data \& AI}{: Android, Firebase, REST APIs/JSON, React (familiar), NumPy, OpenAI Whisper, Data Viz} \\
+     \textbf{Practices}{: Git/GitHub (Pull Requests, Code Review), Agile, MVVM, Accessibility (ARIA), Documentation} \\
+     \textbf{Tools}{: Claude, Cursor, ChatGPT, Android Studio, Visual Studio, Vite, Figma, Unity}
+    }}
+ \end{itemize}
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Spendwise} (CS 2340) $|$ \emph{Java, Android Studio, Firebase, MVVM, Git}}{Sep. -- Nov. 2025}
+          \resumeItemListStart
+            \resumeItem{Built budget calculation with factory and strategy patterns, a reminder system for exceeded budgets and unlogged expenses, and the 5-tab navigation for a 5-person team's MVVM Android budgeting app}
+            \resumeItem{Integrated Firebase budget tracking and deployed the project site to GitHub Pages, delivering across 4 Agile sprints planned on GitHub Projects}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{SpeechWrite} (Hacklytics 2026) $|$ \emph{JavaScript, HTML/CSS, Python, OpenAI Whisper, Figma}}{Feb. 2026}
+          \resumeItemListStart
+            \resumeItem{Designed and built the frontend of a tool that audits speech-recognition bias: a globe heatmap of error rates, per-accent phoneme charts, and an upload-and-analyze flow}
+            \resumeItem{Collected and organized Mozilla Common Voice audio and transcripts by accent for an analysis that found 2--5x higher error rates for speakers from non-Western backgrounds}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Portfolio Website} (lydiahe.com) $|$ \emph{JavaScript, HTML/CSS, Web Audio API, Vite, Git}}{June 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Built and deployed a data-driven site in vanilla JavaScript: 11 case studies render from one data model into a gallery and modal viewer, with hash-based deep links and lazy-loaded media}
+            \resumeItem{Built in accessibility: an ARIA modal with keyboard navigation, labeled toggle states, focus-visible styles, and reduced-motion fallbacks; shipped over 39 commits to a custom domain}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Adversarial AI Bot} (CS 3600) $|$ \emph{Python, NumPy, Git}}{Apr. 2026}
+          \resumeItemListStart
+            \resumeItem{Co-developed an agent placing top 20 in the class tournament, using a custom Hidden Markov Model to track a hidden opponent from noisy sensor data; debugged across hundreds of simulated matches}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Product and Design Senior Ambassador}{July 2026 -- Present}
+      {Meitu Inc.}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Translating user behavior in consumer creative apps (10M+ users) into feature requirements and Figma prototypes for product teams, averaging a 1.3x bonus multiplier per report; one feature adopted into production}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Project Co-Lead}{Summer 2026 -- Present}
+      {Unraveling -- Georgia Tech Video Game Development Club}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Co-leading a 40+ person game team; run 10+ artists' work through GitHub pull requests merged only after sublead review, weekly sprint plans, and onboarding documentation I wrote}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Student Researcher}{Aug. 2026 -- Present}
+      {TokenVerse -- GT Expressive Machinery Lab}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Building environments and level layouts in Blender and Unity for a research game that teaches AI literacy}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Code and 3D Modeling Instructor}{June 2026 -- Aug. 2026}
+      {iCode San Ramon}{San Ramon, CA}
+      \resumeItemListStart
+        \resumeItem{Led Python drone-programming projects (real-time face tracking, photo capture) for weekly K-12 classes, explaining technical concepts step by step}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+\end{document}
