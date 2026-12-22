@@ -559,6 +559,36 @@
     .about .edu b{font-weight:500;color:var(--ink);font-size:1.08rem;}
     .about .edu span{font-family:var(--mono);font-size:.86rem;color:var(--mu);}
 
+
+    /* ════════════ v6: calmer sizes on laptop screens ════════════ */
+    body{font-size:clamp(.98rem,.2vw + .9rem,1.08rem);}
+    .mono{font-size:.82rem;}
+    .hx-big{font-size:clamp(2.8rem,5.6vw,6.8rem);}
+    .tank{width:clamp(250px,25vw,420px);}
+    .hx-sub,.hx-hi,.hx-foot{font-size:.84rem;}
+    .nav-links a{font-size:.8rem;}
+    .nav-name{font-size:.84rem;}
+    .sec-head h2{font-size:clamp(2.2rem,4vw,4.2rem);}
+    .sec-head p{font-size:.8rem;}
+    .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(3rem,5vw,4.5rem) var(--gap);}
+    .grid.feature{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .grid.feature>.card:only-child{grid-column:span 2;}
+    .card-title{font-size:clamp(1.15rem,.6vw + .9rem,1.5rem);}
+    .card-line{font-size:.98rem;}
+    .card-meta,.card-year{font-size:.78rem;}
+    .lede{font-size:clamp(1.4rem,1.1vw + 1rem,2.05rem);}
+    .cs-hero h1{font-size:clamp(2.5rem,3.8vw,4.4rem);}
+    .sub{font-size:clamp(1.25rem,.4vw + 1.05rem,1.5rem);}
+    .stats b{font-size:clamp(1.7rem,2.6vw,2.6rem);}
+    @media(max-width:1100px){.grid,.grid.feature{grid-template-columns:repeat(2,minmax(0,1fr));} .grid.feature>.card:only-child{grid-column:1/-1;}}
+    @media(max-width:700px){.grid,.grid.feature{grid-template-columns:1fr;} body{font-size:1rem;} .card-line{font-size:1rem;}}
+
+    /* v7: wider side margins */
+    :root{--max:1440px;--pad:clamp(1.5rem,15vw,17rem);}
+    body.in-cs{--max:1400px;--pad:clamp(1.5rem,16vw,18rem);}
+    .hx.wrap{padding-inline:clamp(1.5rem,7vw,8rem);}
+    @media(max-width:700px){:root{--pad:1.4rem;} body.in-cs{--pad:1.4rem;}}
+
     /* hero on smaller screens: stack the words around the tank */
     @media(max-width:1000px){
       .hx-stage{grid-template-columns:1fr;justify-items:center;text-align:center;gap:clamp(2.75rem,8vw,4rem);padding-block:2.5rem 3.5rem;}
@@ -1918,7 +1948,7 @@ function route(){
   const from = curCS;
   curCS = null; csEl.hidden = true; csEl.innerHTML = ''; homeEl.hidden = false; prog.hidden = true;
   document.body.classList.remove('in-cs');
-  document.title = 'Lydia He · Technical Artist & Game Developer';
+  document.title = 'Lydia He · Technical Artist & Product Designer';
   const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
   if(target){ if(from) jump(target.getBoundingClientRect().top + window.scrollY); else target.scrollIntoView({behavior: 'smooth'}); }
   else if(from) jump(homeY);
