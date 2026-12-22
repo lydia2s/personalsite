@@ -1,0 +1,189 @@
+%-------------------------
+% Resume in LaTeX
+% Template: Jake Gutierrez (MIT), based on sb2nov/resume
+%-------------------------
+% Lines marked CHECK need one fact confirmed by you before sending.
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section style
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Machine-readable PDF for applicant tracking systems
+\pdfgentounicode=1
+
+%-------------------------
+% Commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{\small#1} & \small #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Lydia He} \\ \vspace{1pt}
+    \small 408-614-9443 $|$ \href{mailto:lhe309@gatech.edu}{\underline{lhe309@gatech.edu}} $|$
+    \href{https://www.linkedin.com/in/lydiahhe}{\underline{linkedin.com/in/lydiahhe}} $|$
+    \href{https://lydiahe.com}{\underline{lydiahe.com}} $|$ U.S. Citizen
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Georgia Institute of Technology}{Atlanta, GA}
+      {B.S. Computational Media (Media \& Games), Minor in Industrial Design $|$ GPA: 3.69/4.00}{Expected May 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Coursework:} Media Device Architecture (C, Game Boy Advance), Linear Algebra, Data Structures \& Algorithms, Object-Oriented Programming, Artificial Intelligence, Computer Audio, Graphic \& Visual Design}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Rhode Island School of Design (RISD)}{Providence, RI}
+      {Pre-College Program, Game Design}{Summer 2023}
+  \resumeSubHeadingListEnd
+\section{Game Development Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Project Co-Lead, Art -- Unraveling}{Summer 2026 -- Dec. 2026}
+      {Georgia Tech Video Game Development Club (Unity 6, Blender)}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Modeled the full cast, both school sets and the centipede boss in Blender as game-ready assets for Unity 6 URP}
+        \resumeItem{Modeled, rigged and animated the Diver and Weaver creatures, and rigged and animated player character Clay}
+        \resumeItem{Built toon-shaded cast materials and particle-trail VFX, then traced 5 of 12 testers' misread attacks to the trails}
+        \resumeItem{Kept 10+ artists' assets consistent by setting the team's Blender-to-Unity 6 pipeline and writing its art guidelines}
+        \resumeItem{Earned unprompted praise for the models, art or effects from 8 of 12 playtesters at the team's Milestone 2 test}
+        \resumeItem{Co-led a 40+ person game team, managing 10+ artists across 3D, VFX, animation and UI in weekly sprints}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Student Researcher}{Aug. 2026 -- Present}
+      {TokenVerse -- GT Expressive Machinery Lab}{Atlanta, GA}
+      \resumeItemListStart
+        \resumeItem{Built rigged 3D models and stylized environments for an AI-literacy research game from the team's 2D concept art}
+        \resumeItem{Supported the lab's CHI PLAY 2027 submission by building URP Shader Graph materials and running playtests}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Other Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Product \& Creative Growth Intern}{Dec. 2026 -- Present}
+      {Meitu Inc. -- previously Global Product \& Design Senior Ambassador, July -- Dec. 2026}{Remote}
+      \resumeItemListStart
+        \resumeItem{Identified UX gaps in AI editing features used by 10M+ people by auditing them against competitor apps' flows}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Code and 3D Modeling Instructor}{June 2026 -- Aug. 2026}
+      {iCode San Ramon}{San Ramon, CA}
+      \resumeItemListStart
+        \resumeItem{Taught weekly K-12 classes of 8--10 students to build Blender, CAD and Python drone-camera projects}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+  \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Korogaru} (Game Boy Advance, course project) $|$ \emph{C, GBA hardware, pixel art}}{Dec. 2026}
+          \resumeItemListStart
+            \resumeItem{Built a solo 4-level runner with a boss fight by writing every system in C against the GBA hardware, no engine}
+            \resumeItem{Achieved smooth 1/16-pixel scrolling with fixed-point math, a hand-planned VRAM layout and per-frame palettes}
+            \resumeItem{Drew all pixel art, painted boss hazard warnings into tilemaps at runtime and saved best scores to SRAM}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Toon Shader Study} (fan art) $|$ \emph{Blender Shader Editor, Texture Painting}}{2026}
+          \resumeItemListStart
+            \resumeItem{Made a 3D character read as 2D art across a 120-frame turntable by building a two-tone cel material in Blender}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Data Dump} (GMTK Game Jam 2026, team of 5) $|$ \emph{Figma, Unity, C\#}}{2026}
+          \resumeItemListStart
+            \resumeItem{Designed all 6 screens and the HUD in Figma for a 48-hour game jam entry, then built the game's UI in Unity}
+          \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Tech Art \& 3D}{: Unity 6 URP, Shader Graph, toon shading, particle VFX, Blender (modeling, rigging, texturing)} \\
+     \textbf{Programming}{: C, C\#, Python, Java, JavaScript, HTML/CSS, Git} \\
+     \textbf{Design}{: Figma, Adobe CC, prototyping, style guides, playtesting} \\
+     \textbf{Languages}{: English, Mandarin Chinese}
+    }}
+ \end{itemize}
+
+\end{document}

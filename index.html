@@ -45,8 +45,8 @@
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
     body{font-family:var(--font);color:var(--text);background:var(--paper);font-weight:400;font-size:clamp(1.02rem,.3vw + .95rem,1.14rem);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;}
-    /* grain over the whole page; it shifts a few times a second like film */
-    body::after{content:'';position:fixed;inset:-50%;z-index:200;pointer-events:none;background-image:var(--grain);opacity:.09;mix-blend-mode:multiply;animation:grain 1.1s steps(1) infinite;}
+    /* grain on the paper only: it sits behind the content, so photos and covers stay clean */
+    body::after{content:'';position:fixed;inset:-50%;z-index:-1;pointer-events:none;background-image:var(--grain);opacity:.09;mix-blend-mode:multiply;animation:grain 1.1s steps(1) infinite;}
     @keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
     img,video,iframe{display:block;max-width:100%;}
     a{color:inherit;}
@@ -159,7 +159,6 @@
     .card.tall .card-media{aspect-ratio:4/5;}
     .card-media>img{width:100%;height:100%;object-fit:cover;transition:opacity .5s steps(3);}
     .card-media.pixel>img,.card-media.pixel>video{image-rendering:pixelated;}
-    .card-media::before{content:'';position:absolute;inset:0;z-index:2;background-image:var(--grain);opacity:.3;mix-blend-mode:multiply;pointer-events:none;}
     .card-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;}
     .card-vid.on{opacity:1;}
     .card-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(1.2rem,2vw,2rem);letter-spacing:-.02em;color:var(--mu);background:var(--soft);}
@@ -481,7 +480,6 @@
     .quote{font-weight:300;}
     figcaption{font-family:var(--mono);font-size:.82rem;letter-spacing:0;line-height:1.5;}
     .zwrap{position:relative;}
-    .zwrap::after{content:'';position:absolute;inset:0;background-image:var(--grain);opacity:.16;mix-blend-mode:multiply;pointer-events:none;}
     img[src*="korogaru"],video[src*="korogaru"]{image-rendering:pixelated;}
     .snd{font-family:var(--mono);font-weight:400;font-size:.8rem;}
     .next{border-top:1px solid var(--ink);}
@@ -722,7 +720,7 @@
     <div class="hx-foot mono pop" style="--i:5">
       <span class="status"><i></i>open to summer 2027 internships</span>
       <div class="hx-now">
-        <a href="#/unraveling"><b>leading</b>unraveling's art team</a>
+        <a href="#/unraveling"><b>led</b>unraveling's art team</a>
         <a href="#/tokenverse"><b>researching</b>tokenverse, gt</a>
         <a href="#about"><b>interning</b>meitu, product &amp; growth</a>
       </div>
@@ -859,21 +857,21 @@ const P = {
 
 /* ─────────────── GAMES ─────────────── */
 'unraveling':{
-  section:'games', title:'Unraveling', year:'2026 (in dev)',
+  section:'games', title:'Unraveling', year:'2026',
   cardTools:'Unity, Blender, Figma', cardRole:'Co-lead: 3D, VFX & UI',
   cover:'images/unraveling-cover.png',
   hook:`A psychological horror game where anxiety is the survival mechanic.`,
   hero:{img:'images/unraveling-class204.jpg', cap:`Class 204 from Clay's seat`},
   snapshot:[
     ['Role','Co-lead · lead for 3D modeling, animation, VFX & UI'],
-    ['Team','GT Video Game Development Club · I lead 10+ artists'],
-    ['Duration','Summer 2026 – present · demo Dec 4, 2026 · release on itch.io or Steam'],
+    ['Team','GT Video Game Development Club · I led 10+ artists'],
+    ['Duration','Summer – Dec 2026 · demo Dec 4, 2026 · releasing on itch.io'],
     ['Engine','Unity 6 (C#)'],
     ['Tools','Blender, Figma, Google Drive, GitHub'],
-    ['Platform','PC · itch.io or Steam'],
+    ['Platform','PC · itch.io'],
   ],
   stats:[
-    ['10+','artists I lead across 3D, animation, VFX and UI'],
+    ['10+','artists I led across 3D, animation, VFX and UI'],
     ['8 of 12','playtesters praised the art, models or effects without being asked'],
     ['10 of 12','playtesters found the UI clear'],
     ['7.7 / 10','average fun rating at the Milestone 2 playtest'],
@@ -884,19 +882,20 @@ const P = {
   ],
   overview:[
     `Unraveling is a first/third-person psychological horror game where anxiety turns an ordinary school day into a fight to stay calm. You play as Clay, keeping your Paranoia meter down by avoiding the teacher's gaze and dodging the creatures that launch at you.`,
-    `I'm one of three leads and run the art side: 3D modeling, animation, VFX and UI, a team of 10+. I made the style guide new artists onboard with, modeled the cast and both sets so far, and built the particle trail VFX. At our Milestone 2 playtest, 8 of 12 players praised the art without being asked. We showed a demo on December 4, and the game will be released on itch.io or Steam.`,
+    `I was one of three leads and ran the art side: 3D modeling, animation, VFX and UI, a team of 10+. I made the style guide new artists onboard with, modeled the cast and both sets, and built the particle trail VFX. At our Milestone 2 playtest, 8 of 12 players praised the art without being asked. We showed a demo on December 4, and the game will be released on itch.io.`,
   ],
   owned:[
-    `Co-lead; I run the 3D modeling, animation, VFX and UI subteams (10+ artists)`,
+    `Co-lead; I ran the 3D modeling, animation, VFX and UI subteams (10+ artists)`,
     `The onboarding art style guide and the 3D pipeline every artist follows`,
     `Modeling the cast (Clay, the teacher, classmates) and both sets (Class 204, the hallway)`,
-    `Modeling the Diver and Weaver creatures, rigged and animated with Hongbi A.`,
+    `Modeling, rigging and animating the Diver and Weaver creatures`,
+    `Rigging and animating Clay, the player character`,
     `Particle trail VFX`,
   ],
   teamOwned:[
     `Concept art and turnarounds: the 2D art team`,
     `UI screens: Sneha and Tanisi, on my UI subteam`,
-    `Teacher rig and animation: Hongbi A. Classmate idles: Harold. Clay's first-person arms: Nathaniel`,
+    `Teacher rig and animation: Hongbi A. Classmate idles: Harold. First-person book hands: Nathaniel`,
     `Programming, music and sound: the programming and audio teams`,
   ],
   goal:`Get 10+ artists of every skill level to one low-poly, toon-shaded look, and make a classroom feel like it's watching you.`,
@@ -907,11 +906,11 @@ const P = {
     `A new milestone every four weeks`,
   ],
   process:[
-    {h:'leading a 10+ person art team', b:`I run four subteams. Each meets weekly, the whole team meets on Sundays, and at every milestone we present what each person made, credited by name. Pull requests don't merge until a sublead reviews them.`, wide:true,
+    {h:'leading a 10+ person art team', b:`I ran four subteams. Each met weekly, the whole team met on Sundays, and at every milestone we presented what each person made, credited by name. Pull requests didn't merge until a sublead reviewed them.`, wide:true,
       media:[{html:`<div class="teamnote"><span class="tape" aria-hidden="true"></span><p class="hand">how the art team runs</p>
         <div><h5>my subteams</h5><p>3D modeling, animation, VFX and UI: 10+ artists, co-led with Krisha U. and Hongbi A.</p></div>
         <div><h5>every week</h5><ul><li>a check-in with each subteam</li><li>whole team, Sundays 7–8 pm</li><li>no merge until a sublead signs off</li></ul></div>
-        <div><h5>every milestone</h5><ol><li><span>M1</span>Sep 18</li><li><span>M2</span>Oct 16, playtest</li><li><span>M3</span>Nov 13</li><li><span>demo</span>Dec 4</li><li><span>release</span>itch.io or Steam</li></ol></div>
+        <div><h5>every milestone</h5><ol><li><span>M1</span>Sep 18</li><li><span>M2</span>Oct 16, playtest</li><li><span>M3</span>Nov 13</li><li><span>demo</span>Dec 4</li><li><span>release</span>itch.io</li></ol></div>
         <div class="full"><h5>where things live</h5><p>Figma for the style guide, UI and each team's boards · a Google Drive folder per team and asset type · the design doc for the art pipeline and modeling rules</p></div>
       </div>`}]},
     {h:'an onboarding guide for new artists', b:`New artists start from a style guide I made in Figma: references and a moody palette of darker blues and reds, 2D rules (low poly, reference proportions, front, side and back views, several sketches before a final), how a concept gets simplified for modelers, and how we model, color and shade in 3D.`, wide:true,
@@ -930,7 +929,7 @@ const P = {
       media:[{img:'images/unraveling-styleguide-environment.png', cap:'Colorways → gray blockout → lit render, from the style guide'},{video:'videos/unraveling-class-idle.mp4', cap:'Class 204 in engine at Milestone 2'}]},
     {h:'the endless hallway', b:`Level 2's hallway is built from modular segments. A random segment appears at the far end each time, so the hall never seems to end.`,
       media:[{img:'images/unraveling-hallway-blender.png', cap:'Modular segments in Blender'}]},
-    {h:'creatures & trails', b:`The Diver attacks fast and direct; the Weaver curves along an unpredictable path. I modeled both from the concept art and rigged and animated them with Hongbi A., then built a trail VFX in Unity's node editor, tuned it in an empty scene, and attached it to both.`, wide:true,
+    {h:'creatures & trails', b:`The Diver attacks fast and direct; the Weaver curves along an unpredictable path. I modeled both from the concept art, rigged and animated them, then built a trail VFX in Unity's node editor, tuned it in an empty scene, and attached it to both.`, wide:true,
       media:[{img:'images/unraveling-diver.png', cap:'Diver: concept → my model', span:true},{img:'images/unraveling-weaver.png', cap:'Weaver: concept → my model', span:true},{img:'images/unraveling-trail-nodes.png', cap:'Trail VFX node graph'},{video:'videos/unraveling-trail-test.mp4', cap:'Trail test in an empty scene'}]},
   ],
   iteration:{
@@ -948,7 +947,7 @@ const P = {
   credits:[
     `Co-led with Krisha U. and Hongbi A., GT Video Game Development Club.`,
     `Concept art and turnarounds by the 2D art team. UI screens by Sneha and Tanisi.`,
-    `Teacher rig and animation by Hongbi A. Classmate idle animations by Harold. Clay's first-person arms by Nathaniel.`,
+    `Teacher rig and animation by Hongbi A. Classmate idle animations by Harold. First-person book hands by Nathaniel.`,
     `Programming, music and sound by the Unraveling programming and audio teams.`,
   ],
 },
@@ -1654,7 +1653,7 @@ const ART = [
 /* Experience */
 const EXP = [
   ['Product & Creative Growth Intern','Meitu Inc.','Dec 2026 – present','Product and creative growth for Meitu\'s photo and video apps, after a Product & Design Senior Ambassador role auditing AI editing features used by 10M+ people.'],
-  ['Project Co-Lead, Art','Unraveling, GT Video Game Development Club','Summer 2026 – present','Co-lead a 40+ person team and directly manage its 10+ artists across 3D, animation, VFX and UI.'],
+  ['Project Co-Lead, Art','Unraveling, GT Video Game Development Club','Summer – Dec 2026','Co-led a 40+ person team and directly managed its 10+ artists across 3D, animation, VFX and UI.'],
   ['Undergraduate Student Researcher','TokenVerse, GT Expressive Machinery Lab','Aug 2026 – present','Environments, 3D assets and level design in Blender and Unity for an AI-literacy research game, working toward CHI PLAY 2027.'],
   ['Code & 3D Modeling Instructor','iCode San Ramon','Jun – Aug 2026','Taught Blender, CAD and Python to weekly K-12 classes.'],
   ['Design Board','GT Chinese Student Association','Sep 2025 – present','Branding, posters and merch for 1,000+ attendee events.'],
